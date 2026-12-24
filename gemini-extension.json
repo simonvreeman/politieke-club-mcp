@@ -1,0 +1,8 @@
+{
+  "name": "politieke-club-mcp",
+  "version": "1.0.0",
+  "description": "Facts about Dutch politics with their sources. Read-only, no account. Answers are in Dutch.",
+  "mcpServers": {
+    "politieke-club": { "httpUrl": "https://politieke.club/mcp" }
+  }
+}

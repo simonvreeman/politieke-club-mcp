@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "politieke-club",
+  "version": "1.0.0",
+  "description": "Facts about Dutch politics with their sources: the 2027 provincial elections, literal quotes from election programmes, votes in parliament and parties. Read-only, no account. Answers are in Dutch.",
+  "author": { "name": "Politieke club", "email": "info@politieke.club", "url": "https://politieke.club/" },
+  "homepage": "https://politieke.club/mcp",
+  "repository": "https://github.com/simonvreeman/politieke-club-mcp",
+  "license": "MIT",
+  "keywords": ["politics", "netherlands", "elections", "parliament", "politiek", "verkiezingen", "provinciale staten", "tweede kamer"]
+}
