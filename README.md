@@ -16,7 +16,9 @@ It is hosted, free and read-only. You need no account and no API key. Tool names
 
 ## Connect
 
-**Claude, ChatGPT and other assistants on the web:** follow the steps on [politieke.club/mcp](https://politieke.club/mcp) (in Dutch).
+**Claude:** open [Politieke club in the Claude directory](https://claude.ai/directory/connectors/politieke-club) and select "Connect to Claude" or "Add".
+
+**ChatGPT and other assistants on the web:** follow the steps on [politieke.club/mcp](https://politieke.club/mcp) (in Dutch).
 
 **Claude Code**
 
